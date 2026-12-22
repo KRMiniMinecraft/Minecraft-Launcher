@@ -1,0 +1,12 @@
+{
+  "name": "Minecraft Mini 런처",
+  "short_name": "MC Mini",
+  "start_url": "./",
+  "scope": "./",
+  "display": "browser",
+  "background_color": "#1b1d22",
+  "theme_color": "#1b1d22",
+  "icons": [{ "src": "icon.svg", "sizes": "any", "type": "image/svg+xml" }],
+  "related_applications": [{ "platform": "play", "id": "com.minecraft.mini" }],
+  "prefer_related_applications": false
+}
